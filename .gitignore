@@ -1,0 +1,9 @@
+.gradio/
+__pycache__/
+venv/
+.venv/
+*.zip
+*.npz
+*.ipynb
+submission.csv
+best_model_fp32.pt
