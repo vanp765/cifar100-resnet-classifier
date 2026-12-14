@@ -14,7 +14,7 @@ A custom ResNet image classifier for 100 classes (CIFAR-100) trained from scratc
 | Baseline CNN (3 conv layers) | 0.6000 | — |
 | Custom ResNet-18 (8 blocks, 200 epochs, 45k train) | 0.8174 | 0.80720 |
 | Custom ResNet-18 (1.5× wider, 300 epochs, 45k train) | 0.8378 | 0.81760 |
-| Final Custom ResNet (10 blocks, 275 epochs, 50k train) | — | <your_final_score> |
+| Final Custom ResNet (10 blocks, 275 epochs, 50k train) | — | 0.84213 |
 
 ## Project Structure
 ```text
